@@ -1,0 +1,305 @@
+<h1>Paisajes</h1>
+<p class="bajada">Por qué las cosas se quedan donde se quedan, y qué hace falta para sacarlas de ahí.</p>
+
+<p>Una botella de agua muy limpia puede enfriarse por debajo de cero grados y seguir líquida. La sacás del freezer con cuidado y es agua. Le das un golpe, y se congela delante tuyo en segundos.</p>
+<p>El golpe no la enfrió. El agua ya "quería" ser hielo desde hacía rato. Entonces, ¿qué estaba esperando?</p>
+
+<h2>La imagen</h2>
+<p>Pensá en una bolita sobre un terreno con lomas y valles. La bolita baja, y el roce la va frenando hasta que se queda en el fondo de un valle. No sabe si ese valle es el más hondo del mapa. Solo siente la pendiente que tiene debajo.</p>
+<p>La física usa este dibujo para casi todo. La posición de la bolita representa <em>cómo está</em> el sistema: agua líquida o hielo, una llave de luz prendida o apagada. La altura representa la energía que cuesta estar así. El agua de la botella estaba en un valle alto, con otro más hondo al lado y una loma en el medio.</p>
+
+<h2>Por qué baja</h2>
+<p>Decimos que la bolita "quiere" bajar, pero no quiere nada. Si no hubiera roce, bajaría, subiría del otro lado hasta la misma altura y volvería, para siempre. Lo que la deja en el fondo es el roce.</p>
+<p>El roce no destruye la energía: la reparte. El movimiento de la bolita, que era uno solo y ordenado, termina convertido en el temblor de muchísimos átomos del piso y del aire. Para que la bolita volviera a subir sola, todos esos temblores tendrían que ponerse de acuerdo y empujarla a la vez. No está prohibido. Es tan improbable que no lo vas a ver.</p>
+<p>Pero si los empujones necesarios son pocos, a veces se ponen de acuerdo. El mismo ambiente que frena a la bolita también la sacude, y de ahí sale casi todo lo que sigue.</p>
+
+<h2>Apostá antes de tocar</h2>
+<p>La bolita de abajo está en el valle izquierdo. Pensá una respuesta para cada pregunta y después probala.</p>
+<ol>
+<li>Si la sacudís apenas, sin parar, ¿se queda para siempre o en algún momento cruza?</li>
+<li>Si inclinás el terreno hacia la derecha muy despacio, ¿la bolita se va corriendo de a poco o salta?</li>
+<li>Después de que cruzó, si volvés a poner el terreno como estaba, ¿vuelve?</li>
+</ol>
+
+<div class="juego">
+<canvas id="lienzo" role="img" aria-label="Una bolita sobre un terreno con dos valles separados por una loma"></canvas>
+<p id="lectura" class="lectura"></p>
+<div class="control"><label for="inclina">Inclinación</label><input id="inclina" type="range" min="-2" max="2" step="0.05" value="0"></div>
+<div class="control"><label for="ruido">Sacudida</label><input id="ruido" type="range" min="0" max="0.7" step="0.01" value="0"></div>
+<div class="control"><label for="roce">Roce</label><input id="roce" type="range" min="0" max="4" step="0.05" value="1"></div>
+<div class="botones">
+<button id="chico">Empujón chico</button>
+<button id="grande">Empujón grande</button>
+</div>
+<p style="margin:.8rem 0 0">También podés tocar el terreno para soltar la bolita en ese lugar.</p>
+</div>
+
+<details><summary>1. La sacudida suave</summary>
+<p>Cruza, pero puede tardar muchísimo. Cada sacudida es chica, y de vez en cuando varias coinciden en la misma dirección. Lo que importa es cuánto mide la loma comparada con la sacudida. Si subís un poco la sacudida, la espera no baja un poco: se desploma. Más abajo está el porqué.</p></details>
+<details><summary>2. La inclinación lenta</summary>
+<p>Las dos cosas. Primero se corre un poquito y parece que no pasa nada. La loma se va achicando sin que se note en la bolita. Cuando la loma desaparece, la bolita cae de golpe al otro valle. La causa fue gradual y el efecto fue brusco.</p></details>
+<details><summary>3. La vuelta atrás</summary>
+<p>No vuelve. Con el terreno de nuevo parejo, la bolita está en el valle derecho y ahí se queda. Para traerla hay que inclinar de más hacia el otro lado. El sistema recuerda por dónde pasó: con las mismas condiciones, está en otro lugar. Eso se llama <em>histéresis</em>.</p></details>
+
+<h2>Las tres cosas que hay que mirar</h2>
+<p><strong>El valle</strong> dice dónde se queda algo. Estar quieto no significa estar en el mejor lugar posible, sino en uno del que cuesta salir.</p>
+<p><strong>La loma</strong> dice cuánto dura. Un diamante, a temperatura y presión comunes, está en un valle más alto que el grafito de un lápiz. No se convierte porque la loma es enorme. Que algo dure no prueba que sea lo mejor: puede que solo tenga una loma alta.</p>
+<p><strong>La sacudida</strong> dice cada cuánto se prueba suerte. En la materia, la sacudida es la temperatura: todo está temblando siempre. Un disco rígido guarda cada bit en un grupito de granos magnéticos, y cada grano es un imancito con dos valles. Si los granos son demasiado chicos, la loma baja y el temblor normal de la materia los da vuelta.</p>
+
+<h2>Por qué la espera se desploma</h2>
+<p>Imaginá que para cruzar la loma hay que sacar cara varias veces seguidas. Con tres caras, sale enseguida. Con diez, hacen falta unos dos mil tiros. Con veinte, unos dos millones. Duplicaste la loma y la espera se multiplicó por mil.</p>
+<p>La bolita hace algo parecido. Para subir necesita una racha de sacudidas a favor, y cada tramo más de loma no <em>suma</em> espera: la <em>multiplica</em>. Una sacudida más fuerte hace el efecto contrario, porque la racha necesaria es más corta.</p>
+<p>Se ve en el juego de arriba. Con la sacudida en 0,2, cruzar lleva entre dos y tres minutos en promedio. En 0,3, alrededor de medio minuto. Es el mismo mecanismo que hace que la comida dure días en la heladera y horas en la mesada: unos pocos grados cambian mucho el ritmo.</p>
+<p>Es también la cuenta de una contraseña: cada letra más multiplica el trabajo de adivinarla probando. La comparación se rompe en un punto. Quien adivina puede anotar lo que ya probó, y la bolita no aprende nada de los intentos fallidos. Llevar mucho tiempo esperando no la acerca a cruzar.</p>
+
+<h2>Adónde y cuándo son dos preguntas</h2>
+<p>Ahora hay cien bolitas, todas en el valle izquierdo. El derecho es un poco más hondo. Antes de tocar, apostá:</p>
+<ol>
+<li>¿Van a terminar todas en el valle más hondo?</li>
+<li>Si bajás la loma, ¿terminan más bolitas a la derecha, o la misma cantidad pero antes?</li>
+</ol>
+<div class="juego">
+<canvas id="lienzo2" style="cursor:default" role="img" aria-label="Cien bolitas sobre un terreno con dos valles, el derecho un poco más hondo"></canvas>
+<canvas id="tira2" class="tira" role="img" aria-label="Porcentaje de bolitas en el valle derecho a lo largo del tiempo, con una línea punteada en el valor al que tiende"></canvas>
+<p id="lectura2" class="lectura"></p>
+<div class="control"><label for="loma2">Loma</label><input id="loma2" type="range" min="0.5" max="1.6" step="0.05" value="1"></div>
+<div class="control"><label for="inclina2">Ventaja del derecho</label><input id="inclina2" type="range" min="0" max="0.4" step="0.01" value="0.15"></div>
+<div class="control"><label for="ruido2">Sacudida</label><input id="ruido2" type="range" min="0.15" max="0.7" step="0.01" value="0.3"></div>
+</div>
+<details><summary>1. ¿Todas al más hondo?</summary>
+<p>No. La mayoría, pero siempre quedan algunas en el otro. Las bolitas nunca dejan de cruzar: al final hay tantas yendo como viniendo, y el reparto deja de cambiar aunque ninguna esté quieta. Eso es un <em>equilibrio</em>: quieto visto de lejos, movido visto de cerca. Con más sacudida el reparto se empareja, porque la diferencia entre los valles importa menos.</p></details>
+<details><summary>2. ¿Más bolitas o más rápido?</summary>
+<p>Casi la misma cantidad, mucho antes. La loma estorba igual en los dos sentidos, así que bajarla apura la ida y también la vuelta. La diferencia de altura entre los valles decide <strong>adónde</strong> se llega. La loma decide <strong>cuándo</strong>.</p></details>
+<p>Una enzima, de las que tu cuerpo usa para casi todo, hace exactamente eso: baja la loma. No vuelve conveniente una reacción que no lo era. Hace que ocurra en un instante lo que ya era cuesta abajo y habría tardado muchísimo. En el caso más famoso, una reacción que sola tardaría unos 78 millones de años en llegar a la mitad ocurre en centésimas de segundo.</p>
+<p>Sirve para revisar planes. Simplificar un trámite baja la loma, y ayuda si la gente ya quería hacerlo. Si no quería, el trámite fácil no cambia nada: el problema está en la altura de los valles. Y al revés, repetir lo bueno que es el destino no sirve de mucho si lo que frena es la loma.</p>
+
+<h2>De qué está hecha una loma</h2>
+<p>Volvamos a la botella. Para congelarse, el agua tiene que empezar por un pedacito de hielo. Ese pedacito gana por dentro, porque ahí las moléculas ya están acomodadas. Pero paga por el borde, donde el hielo y el agua no encajan bien.</p>
+<p>Un pedacito muy chico es casi todo borde: le conviene derretirse. Uno grande es casi todo interior: le conviene crecer. En el medio hay un tamaño justo donde todo se da vuelta, y ese tamaño es la cima de la loma. Las sacudidas arman y desarman pedacitos todo el tiempo, hasta que uno pasa.</p>
+<p>Una mota de polvo o una raspadura del envase da un lugar donde apoyarse, con menos borde que pagar. Por eso la botella tenía que estar limpia. El golpe ayuda a que aparezca el primer pedacito.</p>
+<p>La forma del argumento viaja bien: <em>el costo está en el borde y la ganancia en el interior</em>. Un grupo de tres personas que usa una herramienta distinta del resto pasa el día traduciendo hacia afuera. Con treinta, casi todo ocurre adentro. Si eso es lo que frena, conviene juntar a los treinta en un mismo lugar antes que repartir tres en cada oficina.</p>
+
+<h3>Cuando uno ayuda al siguiente</h3>
+<p>La madera y el aire también están en un valle alto: juntos podrían ser ceniza, humo y mucho calor. Una biblioteca no arde sola porque la loma es alta. El fósforo solo hace cruzar a un pedacito, y el calor que ese pedacito suelta hace cruzar al de al lado.</p>
+<p>Son dos preguntas distintas: qué hace cruzar al primero, y si cada uno que cruza consigue que cruce al menos otro. Si no lo consigue, la chispa se apaga aunque haya sido grande.</p>
+<p>Con el agua pasa algo curioso. Al congelarse también suelta calor, y ese calor <em>frena</em> al resto. La botella sube hasta cero grados y se queda en una mezcla de agua y hielo: si estaba a cinco bajo cero, se congela de golpe apenas una parte de cada quince. Cruzar la loma no siempre dispara todo lo demás.</p>
+
+<h2>¿Se puede saber que está por caer?</h2>
+<p>Al inclinar el terreno de a poco, la bolita casi no se mueve hasta que salta. Mirando dónde está, no te enterás. Pero hay otra cosa para mirar: <strong>cuánto tarda en recuperarse</strong> de una molestia chica.</p>
+<p>Corré la bolita un poquito y mirá cuánto tarda en volver. Repetilo con distintas inclinaciones. Cada prueba deja un punto en el gráfico.</p>
+<div class="juego">
+<canvas id="lienzo3" style="cursor:default" role="img" aria-label="Una bolita en un valle cuya loma se achica al inclinar el terreno"></canvas>
+<canvas id="tira3" class="tira" role="img" aria-label="Tiempo que tarda la bolita en volver, según la inclinación"></canvas>
+<p id="lectura3" class="lectura"></p>
+<div class="control"><label for="inclina3">Inclinación</label><input id="inclina3" type="range" min="0" max="1.45" step="0.05" value="0"></div>
+<div class="botones"><button id="correr3">Correrla un poquito</button></div>
+</div>
+<p>Cerca del borde, el fondo del valle se vuelve casi plano. Con menos pendiente hay menos fuerza que la devuelva, y la vuelta se hace lenta. La bolita sigue más o menos en el mismo lugar, pero el valle ya no la sostiene igual.</p>
+<p>Es una buena costumbre para mirar cualquier cosa: no preguntar solo "¿cómo está?", sino "¿cuánto tarda en reponerse de una mala semana?". Dos equipos pueden rendir lo mismo y estar a distancias muy distintas del salto.</p>
+<p>No es una alarma segura. Una sacudida grande puede hacer saltar a la bolita sin aviso, y algo puede volverse lento por otros motivos.</p>
+
+<h2>Tres maneras de cambiar algo</h2>
+<p>El dibujo sirve para pensar cualquier cosa trabada, porque separa tres estrategias que se suelen confundir:</p>
+<ul>
+<li><strong>Empujar.</strong> Un esfuerzo grande y corto, que pase la loma. Si no llega arriba, vuelve todo al mismo lugar y el esfuerzo se perdió. La mitad del empujón no da la mitad del resultado: probá los dos botones.</li>
+<li><strong>Cambiar el terreno.</strong> Bajar la loma o inclinar el piso. Durante un tiempo no se ve ningún avance, y eso no significa que no esté funcionando.</li>
+<li><strong>Agregar sacudida.</strong> Permitir más variación y esperar. No se controla cuándo ocurre, y también puede sacarte de un valle bueno.</li>
+</ul>
+<p>Un hábito que vuelve a la semana es un empujón que no pasó la loma. Una organización que "de golpe" cambió tal vez llevaba años con la loma bajando.</p>
+<p>En computación, el recocido simulado usa esta idea casi al pie de la letra: empieza con mucha sacudida para no quedar atrapado en el primer pozo, y la baja de a poco para asentarse en uno bueno.</p>
+
+<h2>Un caso, paso a paso</h2>
+<p>Un equipo usa un sistema viejo. Todos dicen que el nuevo es mejor, y hace cuatro años que nadie se cambia. En lugar de discutir si falta voluntad, se puede recorrer el terreno:</p>
+<ol>
+<li><strong>¿El otro valle es más hondo de verdad?</strong> ¿Para quién? Quizás es mejor para quien mantiene el sistema y peor para quien lo usa todos los días. Entonces no hay ninguna loma que explicar: están donde les conviene.</li>
+<li><strong>¿De qué está hecha la loma?</strong> Dos meses trabajando en los dos sistemas a la vez, por ejemplo. Es un costo de borde: existe solo mientras conviven.</li>
+<li><strong>¿Qué pasa si el empujón queda corto?</strong> Migrar la mitad y quedarse sin presupuesto deja al equipo en plena ladera. Lo más probable es que vuelva al sistema viejo, ahora más cansado.</li>
+<li><strong>¿Se puede achicar la loma?</strong> Mudar entera una parte chica que casi no hable con las demás. Tiene poco borde.</li>
+<li><strong>¿El que cruza ayuda al siguiente?</strong> Si el primer grupo deja las herramientas hechas, sí. Si se lleva a la gente que sabía, al revés.</li>
+<li><strong>¿Hay vuelta atrás?</strong> Después de cruzar, la loma queda del otro lado. Te protege si elegiste bien y te atrapa si elegiste mal.</li>
+</ol>
+<p>El dibujo no dio la respuesta. Cambió una pregunta vaga, "¿por qué no cambian?", por seis que se pueden averiguar.</p>
+
+<h2>Dónde engaña</h2>
+<p><strong>No todo tiene un paisaje.</strong> En piedra, papel o tijera, cada opción le gana a otra y la vuelta nunca termina. No se puede dibujar un terreno donde siempre se baje y se llegue otra vez al punto de partida. Si un sistema da vueltas sin parar porque algo lo alimenta, este dibujo no alcanza.</p>
+<p><strong>A veces el terreno se mueve con vos.</strong> En la física de la bolita, el suelo no reacciona al paso de la bolita. En un mercado o en una discusión, sí.</p>
+<p><strong>Hondo no es lo único que cuenta.</strong> Cuando hay mucha sacudida, un valle ancho y poco hondo puede juntar más bolitas que uno hondo y angosto, porque ofrece más lugares donde estar. De eso trata el capítulo de entropía.</p>
+<p><strong>Dos valles son pocos.</strong> Con muchas direcciones posibles, lo que parecía un pozo suele tener una salida por un costado que el dibujo no muestra. Antes de decir "estoy trabado", conviene preguntarse en qué dirección no se miró.</p>
+<p>Y fuera de la física, el paisaje es una comparación. Ayuda a hacer buenas preguntas, pero no prueba nada por sí solo.</p>
+
+<h2>Para tocar con las manos</h2>
+<p>Buscá una hebilla de pelo de las que hacen "clic", o la tapa de metal de un frasco, de esas que saltan en el centro. Apretá muy despacio y prestá atención al dedo. Vas a sentir la resistencia crecer, después aflojar, y al final la pieza se va sola. El punto donde afloja es la cima de la loma.</p>
+<p>Con una balanza de cocina debajo se puede ver el número subir y caer de golpe. Es una propuesta: todavía no lo medimos.</p>
+
+<h2>Para llevarse</h2>
+<ul>
+<li>Estar quieto dice que cuesta salir. No dice que sea el mejor lugar.</li>
+<li>La diferencia entre los valles decide adónde. La loma y la sacudida deciden cuándo.</li>
+<li>La espera se multiplica con la loma. Por eso cambios chicos del ambiente cambian todo.</li>
+<li>Un salto brusco no necesita una causa brusca.</li>
+<li>Para saber si algo está firme, mirá cuánto tarda en reponerse.</li>
+</ul>
+
+<h2>Para quedarse pensando</h2>
+<ol>
+<li>Elegí algo tuyo que lleva años igual. ¿Está en un valle hondo, o en uno alto con una loma grande? ¿Qué verías distinto en cada caso?</li>
+<li>¿Qué conviene que tenga una loma alta? Una contraseña, una ley, una amistad, un bit.</li>
+<li>¿Se te ocurre algo que parezca trabado y en realidad esté dando vueltas, como piedra, papel o tijera?</li>
+</ol>
+<script>
+// Terreno: dos valles en x = -1 y x = 1, con una loma de altura h en x = 0.
+const altura = (x, i, h = 1) => h * (x * x - 1) ** 2 - i * x;
+const pendiente = (x, i, h = 1) => 4 * h * x * (x * x - 1) - i;
+function normal() {
+  return Math.sqrt(-2 * Math.log(1 - Math.random())) * Math.cos(2 * Math.PI * Math.random());
+}
+// Un paso de tiempo. El roce y la sacudida van juntos: es una bolita en contacto con un ambiente.
+function paso(b, p, dt) {
+  b.v -= pendiente(b.x, p.inclina, p.loma) * dt / 2;
+  b.x += b.v * dt / 2;
+  const c = Math.exp(-p.roce * dt);
+  b.v = c * b.v + Math.sqrt((1 - c * c) * p.ruido) * normal();
+  b.x += b.v * dt / 2;
+  b.v -= pendiente(b.x, p.inclina, p.loma) * dt / 2;
+}
+
+const $ = id => document.getElementById(id);
+const lienzo = $("lienzo");
+const bola = { x: -1, v: 0 }, par = { inclina: 0, ruido: 0, roce: 1 };
+let lado = -1, cruces = 0, reloj = 0, desde = 0;
+const X = 2, ABAJO = -2.6, ARRIBA = 3.4;
+
+function reiniciar() {
+  bola.x = -1; bola.v = 0; lado = -1; cruces = 0; reloj = 0; desde = 0;
+  par.inclina = 0; par.ruido = 0; par.roce = 1;
+  $("inclina").value = 0; $("ruido").value = 0; $("roce").value = 1;
+  for (const k of ["inclina", "ruido", "roce"]) $(k).mostrar();
+}
+function avanzar(t) {
+  for (let k = Math.round(t / 0.005); k > 0; k--) {
+    paso(bola, par, 0.005);
+    reloj += 0.005;
+    // Cuenta un cruce solo cuando llega bien adentro del otro valle.
+    if (bola.x * lado < -0.7) { lado = -lado; cruces++; desde = reloj; }
+  }
+}
+const color = n => getComputedStyle(document.documentElement).getPropertyValue(n);
+// Ajusta el lienzo a la pantalla y lo deja limpio.
+function limpiar(l) {
+  const c = l.getContext("2d"), w = l.clientWidth, h = l.clientHeight, d = window.devicePixelRatio || 1;
+  if (l.width !== Math.round(w * d) || l.height !== Math.round(h * d)) { l.width = Math.round(w * d); l.height = Math.round(h * d); }
+  c.setTransform(d, 0, 0, d, 0, 0);
+  c.clearRect(0, 0, w, h);
+  return [c, w, h];
+}
+// Dibuja el terreno y devuelve una función que apoya bolitas encima, a una distancia "alto" del suelo.
+function terreno(l, i, loma) {
+  const [c, w, h] = limpiar(l);
+  const px = x => (x + X) / (2 * X) * w, py = y => h - (y - ABAJO) / (ARRIBA - ABAJO) * h;
+  c.beginPath();
+  for (let k = 0; k <= w + 2; k += 2) c.lineTo(k, py(altura(k / w * 2 * X - X, i, loma)));
+  c.strokeStyle = color("--borde"); c.lineWidth = 2; c.stroke();
+  c.lineTo(w + 2, h); c.lineTo(0, h); c.closePath();
+  c.fillStyle = color("--tierra"); c.fill();
+  return (x, r, alto = r) => {
+    const m = pendiente(x, i, loma) * (h / (ARRIBA - ABAJO)) / (w / (2 * X)), n = Math.hypot(1, m);
+    c.beginPath();
+    c.arc(px(x) - alto * m / n, py(altura(x, i, loma)) - alto / n, r, 0, 7);
+    c.fillStyle = color("--bola"); c.fill();
+  };
+}
+function dibujar() {
+  terreno(lienzo, par.inclina)(bola.x, 10);
+  $("lectura").textContent = `Está en el valle ${lado < 0 ? "izquierdo" : "derecho"} desde hace ${Math.floor(reloj - desde)} unidades de tiempo. Cruces: ${cruces}.`;
+}
+
+// Segundo juego: cien bolitas que no se tocan entre sí.
+const par2 = { inclina: 0.15, ruido: 0.3, roce: 1, loma: 1 };
+let grupo = [], historia = [], reloj2 = 0;
+const LARGO = 300; // unidades de tiempo que entran en la tira
+function reiniciar2() {
+  grupo = Array.from({ length: 100 }, () => ({ x: -1, v: Math.sqrt(par2.ruido) * normal(), alto: 5 + 40 * Math.random() }));
+  historia = []; reloj2 = 0;
+}
+const derecha = () => grupo.filter(b => b.x > 0).length;
+// Reparto al que tiende, sumando el peso de Boltzmann de cada lugar.
+function destino(p) {
+  let a = 0, b = 0;
+  for (let x = -3; x < 3; x += 0.01) {
+    const peso = Math.exp(-altura(x + 0.005, p.inclina, p.loma) / p.ruido);
+    if (x + 0.005 > 0) a += peso; else b += peso;
+  }
+  return 100 * a / (a + b);
+}
+function avanzar2(t) {
+  for (let k = Math.round(t / 0.02); k > 0; k--) {
+    for (const b of grupo) paso(b, par2, 0.02);
+    reloj2 += 0.02;
+    if (!historia.length || reloj2 - historia[historia.length - 1][0] >= 0.5) historia.push([reloj2, derecha()]);
+  }
+  while (historia.length && historia[0][0] < reloj2 - LARGO) historia.shift();
+}
+function dibujar2() {
+  const poner = terreno($("lienzo2"), par2.inclina, par2.loma);
+  for (const b of grupo) poner(b.x, 4, b.alto);
+  const [c, w, h] = limpiar($("tira2")), meta = destino(par2);
+  const py = y => h - 8 - y / 100 * (h - 30), t0 = Math.max(0, reloj2 - LARGO);
+  c.font = (w < 420 ? 13 : 15) + "px Rotulo,system-ui,sans-serif"; c.fillStyle = color("--suave");
+  c.fillText("Porcentaje a la derecha (punteado: adonde tiende)", 0, 13);
+  c.strokeStyle = color("--linea"); c.lineWidth = 1;
+  c.beginPath(); c.moveTo(0, py(0)); c.lineTo(w, py(0)); c.stroke();
+  c.strokeStyle = color("--borde"); c.lineWidth = 1.5; c.setLineDash([5, 5]);
+  c.beginPath(); c.moveTo(0, py(meta)); c.lineTo(w, py(meta)); c.stroke(); c.setLineDash([]);
+  c.strokeStyle = color("--bola"); c.lineWidth = 2;
+  c.beginPath(); for (const [t, y] of historia) c.lineTo((t - t0) / LARGO * w, py(y)); c.stroke();
+  $("lectura2").textContent = `A la derecha: ${derecha()} de 100. A la larga, unas ${Math.round(meta)}.`;
+}
+
+// Tercer juego: cuánto tarda en volver después de correrla, sin sacudidas y con mucho roce.
+const par3 = { inclina: 0, ruido: 0, roce: 4 };
+const fondo = i => { let x = -1; for (let k = 0; k < 50; k++) x -= pendiente(x, i) / (12 * x * x - 4); return x; };
+const bola3 = { x: -1, v: 0 };
+let puntos = [], midiendo = false, reloj3 = 0, ultimo = null;
+const CORRIDA = 0.12, FILO = 8 / (3 * Math.sqrt(3)); // FILO: inclinación donde desaparece la loma
+function correr3() { bola3.x = fondo(par3.inclina) + CORRIDA; bola3.v = 0; midiendo = true; reloj3 = 0; }
+function avanzar3(t) {
+  const f = fondo(par3.inclina);
+  if (!midiendo) { bola3.x = f; return; }
+  for (let k = Math.round(t / 0.005); k > 0 && midiendo; k--) {
+    paso(bola3, par3, 0.005);
+    reloj3 += 0.005;
+    // Volvió cuando recorrió el 90 % del camino.
+    if (Math.abs(bola3.x - f) < CORRIDA / 10) { midiendo = false; ultimo = reloj3; puntos.push([par3.inclina, reloj3]); }
+  }
+}
+function dibujar3() {
+  terreno($("lienzo3"), par3.inclina)(bola3.x, 10);
+  const [c, w, h] = limpiar($("tira3")), px = i => 6 + i / 1.7 * (w - 12), py = t => h - 22 - t / 8 * (h - 45);
+  c.font = (w < 420 ? 13 : 15) + "px Rotulo,system-ui,sans-serif"; c.fillStyle = color("--suave");
+  c.fillText("Tiempo en volver", 0, 13); c.fillText("inclinación →", 0, h - 5);
+  c.textAlign = "right"; c.fillText("acá salta", px(FILO) - 5, 13); c.textAlign = "left";
+  c.strokeStyle = color("--linea"); c.lineWidth = 1;
+  c.beginPath(); c.moveTo(0, py(0)); c.lineTo(w, py(0)); c.stroke();
+  c.strokeStyle = color("--borde"); c.setLineDash([5, 5]);
+  c.beginPath(); c.moveTo(px(FILO), 4); c.lineTo(px(FILO), py(0)); c.stroke(); c.setLineDash([]);
+  c.fillStyle = color("--bola");
+  for (const [i, t] of puntos) { c.beginPath(); c.arc(px(i), py(t), 4, 0, 7); c.fill(); }
+  $("lectura3").textContent = midiendo ? `Volviendo… ${reloj3.toFixed(1).replace(".", ",")} unidades de tiempo.`
+    : ultimo === null ? "Todavía no la corriste." : `La última vez tardó ${ultimo.toFixed(1).replace(".", ",")} unidades de tiempo.`;
+}
+
+for (const k of ["inclina", "ruido", "roce"]) $(k).addEventListener("input", e => { par[k] = +e.target.value; });
+for (const [k, v] of [["chico", 1.8], ["grande", 2.5]]) $(k).addEventListener("click", () => { bola.v += lado < 0 ? v : -v; });
+lienzo.addEventListener("click", e => {
+  const c = lienzo.getBoundingClientRect();
+  bola.x = Math.max(-1.6, Math.min(1.6, (e.clientX - c.left) / c.width * 2 * X - X));
+  bola.v = 0; lado = bola.x < 0 ? -1 : 1; desde = reloj;
+});
+for (const k of ["loma", "inclina", "ruido"]) $(k + "2").addEventListener("input", e => { par2[k] = +e.target.value; });
+$("inclina3").addEventListener("input", e => { par3.inclina = +e.target.value; midiendo = false; });
+$("correr3").addEventListener("click", correr3);
+reiniciar2();
+juego(["lienzo"], dt => avanzar(dt * 3), dibujar, reiniciar);
+juego(["lienzo2", "tira2"], dt => avanzar2(dt * 6), dibujar2, reiniciar2);
+juego(["lienzo3", "tira3"], dt => avanzar3(dt * 2), dibujar3, () => { puntos = []; ultimo = null; midiendo = false; });
+</script>

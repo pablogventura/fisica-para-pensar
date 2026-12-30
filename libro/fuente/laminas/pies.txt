@@ -1,0 +1,20 @@
+01 Un terreno con dos valles, inclinado cada vez un poco más.
+02 Un hilo cortado en setenta y dos momentos de la vuelta. Siempre sale derecho.
+03 Un péndulo: el ángulo a lo ancho, la velocidad a lo alto. Cada línea es una energía que no cambia.
+04 Un cubo de ocho de lado. Tiene 512 cubitos, y solo 296 tocan el aire.
+05 La respuesta a un empujón con ritmo. Cada línea tiene un poco menos de roce que la anterior.
+06 El modelo de Lorenz, de 1963. Es una sola línea, y nunca vuelve a pasar por el mismo lugar.
+07 Un gas en un instante. La cola de cada partícula muestra su velocidad.
+08 Un orden que se pierde de a poco, a la manera de Georg Nees.
+09 Vecinos que se copian, justo en el ruido crítico. Hay islas de todos los tamaños.
+10 La reacción de este capítulo. El dibujo dura mientras entre alimento.
+11 Las crestas de dos fuentes que vibran a la vez.
+12 Dos cargas opuestas. Las líneas claras siguen el empuje y las tenues lo cruzan en ángulo recto.
+13 Las líneas de una carga que se sacude. Cada quiebre salió de ella hace un rato.
+14 Una órbita. La fuerza es igual en todas las direcciones, y el giro se conserva.
+15 El espacio a lo ancho, el tiempo a lo alto. Las dos diagonales son la luz.
+16 El cañón de Newton: veintitrés disparos, cada uno más rápido que el anterior.
+17 4200 electrones que llegaron de a uno a una pantalla, con dos ranuras abiertas.
+18 Treinta y seis filtros, girados de a poco hasta quedar cruzados.
+19 El átomo de hidrógeno en uno de sus escalones altos. Cada línea une lugares con igual chance de encontrar al electrón.
+20 Un contorno complicado y sus versiones cada vez más simples, hasta el círculo.

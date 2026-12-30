@@ -1,0 +1,14 @@
+__pycache__/
+.pytest_cache/
+
+# Material de trabajo y documentos de terceros: quedan fuera del repositorio
+/AGENTS.md
+/archivo/
+/catalog/
+/programas/
+/plan-de-estudios-2010.md
+/planning/*
+!/planning/fuentes.md
+/scripts/catalogo.py
+/scripts/grafo.py
+/tests/test_grafo.py
